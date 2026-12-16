@@ -1,221 +1,181 @@
-## Hi there 👋
+<!-- Profile README for AhmedSalama222 -->
 
-<h2><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> नमस्ते (Namaste)🙏🏻, I'm Anmol Pratap Singh! <img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50"></h2>
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
-<p><em>Technical Lead at <a href="#">######
-</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
-</em></p>
+<h1 align="center">Hi there, I'm Ahmed Salama Abdullah 👋</h1>
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/misteranmol?label=Follow)](https://twitter.com/intent/follow?screen_name=misteranmol)
-[![Linkedin: anmol](https://img.shields.io/badge/-anmol-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/anmol-p-singh/)](https://www.linkedin.com/in/anmol098/)
-![GitHub followers](https://img.shields.io/github/followers/anmol098?label=Follow&style=social)
-[![website](https://img.shields.io/badge/Website-46a2f1.svg?&style=flat-square&logo=Google-Chrome&logoColor=white&link=https://anmolsingh.me/)](https://anmolsingh.me/)
-![](https://visitor-badge.glitch.me/badge?page_id=anmol098.anmol098)
-![Waka Readme](https://github.com/anmol098/anmol098/workflows/Waka%20Readme/badge.svg)
-<a href="https://trendshift.io/developers/2235" target="_blank"><img src="https://trendshift.io/api/badge/developers/2235" alt="anmol098 | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<h3 align="center">Full Stack .NET Developer | C# | ASP.NET Core | SQL Server</h3>
 
-### 📫 Like to meet me?
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=19A7FF&center=true&vCenter=true&width=650&lines=Building+scalable+web+applications;Learning%2C+building%2C+and+growing+with+.NET" alt="Typing SVG" />
+</p>
 
-Pick a slot if you'd like to meet me and chat about anything you are passionate about - but make sure to describe the agenda
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AhmedSalama222&style=flat-square&color=blue" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/AhmedSalama222?style=flat-square&label=Followers" alt="GitHub followers" />
+</p>
 
-<a href="https://calendly.com/anmol098/30min" target="_blank"><img width="498" alt="meet_link" src="https://user-images.githubusercontent.com/15426564/144297439-f530f383-e73e-41e0-9914-a9b7d3f432e5.png"></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ahmedsalama-" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/AhmedSalama222" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:ahmed.salamaa.eg@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://wa.me/201102434972" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+  <a href="https://kaleidoscopic-tanuki-17d07f.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0B7285?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
 
-👇 Hit in your console or terminal to connect with me.
+<img align="right" alt="Developer coding animation" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-```bash
-npx anmol
-```
-**👆 This command line tool can be found at [npx anmol](https://github.com/anmol098/npx_card)**
+## 👨‍💻 About Me
 
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
+- 🎓 Computer Science student at **El Shorouk Academy** (2023–2027).
+- 💻 Focused on **Full Stack .NET Development**, with a strong interest in backend engineering.
+- 🚀 I build and practice web applications using **C#, ASP.NET Core, RESTful APIs, Entity Framework Core, and SQL Server**.
+- 🎨 I also work with frontend fundamentals: **HTML, CSS, JavaScript, and Bootstrap**.
+- 📚 I have taken part in training and learning programs through **ITI, DEPI, and AfaaqWare Academy**.
+- 🏅 Completed **AfaaqWare Back-End Training Program – Level 1** (48 training hours, September 2026).
+- 🌱 Currently improving my skills in software architecture, clean code, and building complete web applications.
+- 🎯 Interested in internship and junior developer opportunities where I can learn, contribute, and grow.
+
+## 🧰 Tech Stack & Tools
+
+### Programming Languages
+<p>
+  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
+
+### Backend Development
+<p>
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+  <img src="https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET MVC" />
+  <img src="https://img.shields.io/badge/Web_API-00599C?style=for-the-badge&logo=swagger&logoColor=white" alt="Web API" />
+  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=swagger&logoColor=white" alt="REST APIs" />
+</p>
+
+### Database & ORM
+<p>
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
+</p>
+
+### Frontend Development
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript ES6 plus" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/React_Basics-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React basics" />
+</p>
+
+### Tools & Engineering Concepts
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio" />
+  <img src="https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server Management Studio" />
+</p>
+
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms fundamentals
+- SOLID Principles and Clean Code
+- Dependency Injection
+- Repository Pattern and 3-Tier Architecture
+- LINQ and Entity Framework Core
+- CRUD Operations and Relational Database Design
+
+## 🚀 Selected Projects
+
+### [Le Gourmet – Restaurant API](https://github.com/AhmedSalama222/Resurant_API_Project)
+
+A restaurant backend API built with **ASP.NET Core (.NET 10), Entity Framework Core, and SQL Server**. The repository documentation describes JWT authentication and a layered **Controllers → Services → Repositories** structure.
+
+**Key features documented in the project:**
+- Authentication and user registration/login using JWT.
+- Menu categories and menu item management.
+- Order creation and order status management.
+- Customer reviews and contact messages.
+- Role-based access for administrative operations.
+- Swagger documentation for API testing.
+
+**Technologies:** `C#` · `.NET 10` · `ASP.NET Core Web API` · `EF Core` · `SQL Server` · `JWT` · `Swagger`
+
+### [Portfolio Website](https://github.com/AhmedSalama222/Portfolio)
+
+A public portfolio repository. You can also visit the deployed portfolio:
+
+**[Open Portfolio Website](https://kaleidoscopic-tanuki-17d07f.netlify.app/)**
+
+### More Projects
+
+I’m continuously adding practice and application projects to GitHub. Explore the repositories for more work related to ASP.NET Core, MVC, APIs, database development, and frontend practice:
+
+**[Browse all public repositories](https://github.com/AhmedSalama222?tab=repositories)**
+
+## 🎓 Education & Training
+
+- **B.Sc. in Computer Science** — El Shorouk Academy, Egypt | 2023–2027
+- **ITI** — Technical training program
+- **DEPI** — Digital Egypt Pioneers Initiative training program
+- **AfaaqWare Academy** — Back-End Training Program, Level 1 | 48 Hours | September 2026
+
+## 📌 A Little More About Me
 
 ```javascript
-const anmol = {
-  name: "Anmol Pratap Singh",
-  pronouns: ["he", "him"],
-  languages: ["TypeScript", "JavaScript", "Python", "Dart"],
-  askMeAbout: [
-    "web development",
-    "mobile app development",
-    "cloud architecture",
-    "generative AI",
-    "agentic systems",
-    "SaaS products",
-    "system design"
+const ahmedSalama = {
+  name: "Ahmed Salama Abdullah",
+  role: "Full Stack .NET Developer",
+  education: "B.Sc. Computer Science — El Shorouk Academy",
+  languages: ["C#", "JavaScript"],
+  backend: ["ASP.NET Core", "ASP.NET Core MVC", "Web API", "REST APIs"],
+  frontend: ["HTML5", "CSS3", "JavaScript", "Bootstrap", "React (Basic)"],
+  database: ["SQL Server", "Entity Framework Core"],
+  tools: ["Git", "GitHub", "Visual Studio", "SSMS"],
+  concepts: [
+    "OOP",
+    "SOLID Principles",
+    "Clean Code",
+    "Dependency Injection",
+    "Repository Pattern",
+    "3-Tier Architecture"
   ],
-
-  technologies: {
-    frontend: {
-      frameworks: ["React", "Next.js"],
-      styling: ["Tailwind CSS", "Sass", "Bootstrap"],
-      uiLibraries: [
-        "Material UI",
-        "Ant Design",
-        "Chakra UI",
-        "shadcn/ui"
-      ]
-    },
-
-    backend: {
-      node: ["Node.js", "Express", "NestJS"],
-      python: ["Flask"]
-    },
-
-    mobile: {
-      crossPlatform: ["Flutter"]
-    },
-
-    devOps: {
-      tools: ["Docker", "GitHub Actions", "Nginx"],
-      practices: ["CI/CD", "Infrastructure as Code"]
-    },
-
-    cloud: {
-      aws: [
-        "EC2",
-        "S3",
-        "RDS",
-        "Lambda",
-        "Fargate",
-        "CloudWatch"
-      ],
-      gcp: [
-        "Compute Engine",
-        "Cloud Run",
-        "Cloud Functions",
-        "Cloud Storage",
-        "Firestore",
-        "BigQuery"
-      ]
-    },
-
-    databases: {
-      relational: ["PostgreSQL"],
-      nosql: ["MongoDB", "Firebase Realtime DB", "Firestore"],
-      inMemory: ["Redis"]
-    },
-
-    realtimeAndAPIs: [
-      "REST APIs",
-      "WebSockets",
-      "Socket.IO"
-    ],
-
-    ai: {
-      generativeAI: [
-        "LLM integration",
-        "Prompt engineering",
-        "Vector databases",
-        "AI agents",
-        "Workflow automation"
-      ],
-      architectures: [
-        "agentic architecture",
-        "tool-augmented agents",
-        "multi-agent systems"
-      ],
-      models: ["OpenAI", "Gemini", "Llama"]
-    }
-  },
-
-  architecture: {
-    frontend: ["SPA", "SSR"],
-    backend: ["monolith", "microservices", "serverless"],
-    cloudPatterns: [
-      "event-driven",
-      "agentic systems",
-      "scalable SaaS"
-    ],
-    data: ["relational", "nosql", "in-memory"]
-  },
-currentFocus:"Building scalable AI-first SaaS products with agentic architectures",
-funFact: "Most bugs disappear after a coffee and a clean commit history"
+  currentFocus:
+    "Building practical full-stack applications with ASP.NET Core and improving software architecture",
+  goal: "Keep learning, build useful software, and grow as a software engineer"
 };
 ```
 
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> 😊</em>
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AhmedSalama222&show_icons=true&theme=tokyonight&hide_border=true" alt="Ahmed's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedSalama222&layout=compact&theme=tokyonight&hide_border=true" alt="Ahmed's most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AhmedSalama222&theme=tokyonight&hide_border=true" alt="Ahmed's GitHub contribution streak" />
+</p>
+
+> Note: GitHub language statistics reflect the languages detected in public repositories. They are not a measure of proficiency.
+
+## 🤝 Let's Connect
+
+I'm always glad to connect with developers, exchange knowledge, discuss software development, and explore opportunities to collaborate.
+
+- **Email:** [ahmed.salamaa.eg@gmail.com](mailto:ahmed.salamaa.eg@gmail.com)
+- **LinkedIn:** [linkedin.com/in/ahmedsalama-](https://www.linkedin.com/in/ahmedsalama-)
+- **GitHub:** [github.com/AhmedSalama222](https://github.com/AhmedSalama222)
+- **Portfolio:** [Visit my portfolio](https://kaleidoscopic-tanuki-17d07f.netlify.app/)
+- **WhatsApp:** [Message me](https://wa.me/201102434972)
 
 ---
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C520%20hrs%2010%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-259%20hrs%208%20mins-blue?style=flat)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-183-blue?style=flat)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-663.12%20million%20lines%20of%20code-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 400.5 kB Used in GitHub's Storage 
- > 
-> 🏆 5,047 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 28 Public Repositories 
- > 
-> 🔑 34 Private Repositories 
- > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                60621 commits       ████████░░░░░░░░░░░░░░░░░   33.53 % 
-🌆 Daytime                52443 commits       ███████░░░░░░░░░░░░░░░░░░   29.01 % 
-🌃 Evening                45016 commits       ██████░░░░░░░░░░░░░░░░░░░   24.90 % 
-🌙 Night                  22692 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.55 % 
-```
-📅 **I'm Most Productive on Saturday** 
-
-```text
-Monday                   17415 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   09.63 % 
-Tuesday                  32488 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.97 % 
-Wednesday                27449 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.18 % 
-Thursday                 19164 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.60 % 
-Friday                   19165 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.60 % 
-Saturday                 33912 commits       █████░░░░░░░░░░░░░░░░░░░░   18.76 % 
-Sunday                   31179 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Dubai
-
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-
-💻 Operating System: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-**I Mostly Code in JavaScript** 
-
-```text
-JavaScript               34 repos            █████████░░░░░░░░░░░░░░░░   36.56 % 
-TypeScript               20 repos            █████░░░░░░░░░░░░░░░░░░░░   21.51 % 
-Rich Text Format         1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
-MDX                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
-HTML                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
-```
-
-
-
-
- Last Updated on 15/12/2026 20:46:19 UTC
-<!--END_SECTION:waka-->
-
-**These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
-
-NOTE: Top languages does not indicate my skill level or anything like that. It is just a metric of which languages have been hosted by me on GitHub based on the usage across repositories. There are others which I haven't put up on GitHub.
-
+<p align="center"><i>“Learn continuously. Build thoughtfully. Improve every day.”</i></p>
