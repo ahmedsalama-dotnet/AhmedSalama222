@@ -1,16 +1,26 @@
 ## Hi there 👋
 
-<!--
-**AhmedSalama222/AhmedSalama222** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src='https://x.tw93.fun/images/hi.gif' alt='Hi' width="20"/> Hey World! I'm **Tw93**, a Product Engineer building easy-to-use tools to simplify life. **Creator of Kaku | Waza | Kami | Mole | Pake | MiaoYan** with Rust, Swift, Shell & TypeScript. <!-- github_stats starts -->14,174 followers, 193,309 stars, 20,239 forks<!-- github_stats ends --> across code projects.
 
-Here are some ideas to get you started:
+My apps: [Mole](https://mole.fit) keeps your Mac and PC clean, [Yado](https://yado.house) manages your iPhone from a Mac, [Pake](https://pake.run) turns websites into desktop apps, [MiaoYan](https://miaoyan.app) is a lightweight Markdown notebook, and [Kaku](https://kaku.fun) is an AI-friendly terminal.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table width="1200px" cellspacing="0" cellpadding="0">
+<tr>
+<td width="600px" valign="top">
+
+**Latest Releases**
+
+<!-- recent_releases starts -->
+• [Lazo v0.2.0](https://github.com/tw93/Lazo/releases/tag/v0.2.0) - 2026-12-13<br>• [Kaku V0.33.0 Encore](https://github.com/tw93/Kaku/releases/tag/V0.33.0) - 2026-12-12<br>• [Mole V1.77.0 Precise](https://github.com/tw93/Mole/releases/tag/V1.77.0) - 2026-12-12<br>• [Waza V3.44.0 Plain](https://github.com/tw93/Waza/releases/tag/v3.44.0) - 2026-12-11<br>• [MiaoYan V4.14.0 Zinogre](https://github.com/tw93/MiaoYan/releases/tag/V4.14.0) - 2026-12-07<br>• [Pake V3.22.0 Anchor](https://github.com/tw93/Pake/releases/tag/V3.22.0) - 2026-12-07
+<!-- recent_releases ends -->
+</td>
+<td width="600px" valign="top">
+
+**Recent Posts**
+
+<!-- blog starts -->
+• [32 Best Restaurants...aten at in Hangzhou](https://tw93.fun/en/2026-12-14/hangzhou-food.html) - 2026-12-14<br>• [36 Good Things I Bought in 2026](https://tw93.fun/en/2026-12-04/goods.html) - 2026-12-04<br>• [The Mac Apps I Use Every Day in 2026](https://tw93.fun/en/2026-11-23/mac-apps.html) - 2026-11-23<br>• [294. Little Bicycle](https://weekly.tw93.fun/en/posts/294/) - 2026-12-14<br>• [293. Xixi Dawn Redwoods](https://weekly.tw93.fun/en/posts/293/) - 2026-12-07<br>• [292. Asian Games Park](https://weekly.tw93.fun/en/posts/292/) - 2026-11-30
+<!-- blog ends -->
+</td>
+</tr>
+</table>
