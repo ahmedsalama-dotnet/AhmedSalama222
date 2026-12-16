@@ -1,26 +1,221 @@
 ## Hi there 👋
 
-<img src='https://x.tw93.fun/images/hi.gif' alt='Hi' width="20"/> Hey World! I'm **Tw93**, a Product Engineer building easy-to-use tools to simplify life. **Creator of Kaku | Waza | Kami | Mole | Pake | MiaoYan** with Rust, Swift, Shell & TypeScript. <!-- github_stats starts -->14,174 followers, 193,309 stars, 20,239 forks<!-- github_stats ends --> across code projects.
+<h2><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> नमस्ते (Namaste)🙏🏻, I'm Anmol Pratap Singh! <img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50"></h2>
+<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
+<p><em>Technical Lead at <a href="#">######
+</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
+</em></p>
 
-My apps: [Mole](https://mole.fit) keeps your Mac and PC clean, [Yado](https://yado.house) manages your iPhone from a Mac, [Pake](https://pake.run) turns websites into desktop apps, [MiaoYan](https://miaoyan.app) is a lightweight Markdown notebook, and [Kaku](https://kaku.fun) is an AI-friendly terminal.
+[![Twitter Follow](https://img.shields.io/twitter/follow/misteranmol?label=Follow)](https://twitter.com/intent/follow?screen_name=misteranmol)
+[![Linkedin: anmol](https://img.shields.io/badge/-anmol-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/anmol-p-singh/)](https://www.linkedin.com/in/anmol098/)
+![GitHub followers](https://img.shields.io/github/followers/anmol098?label=Follow&style=social)
+[![website](https://img.shields.io/badge/Website-46a2f1.svg?&style=flat-square&logo=Google-Chrome&logoColor=white&link=https://anmolsingh.me/)](https://anmolsingh.me/)
+![](https://visitor-badge.glitch.me/badge?page_id=anmol098.anmol098)
+![Waka Readme](https://github.com/anmol098/anmol098/workflows/Waka%20Readme/badge.svg)
+<a href="https://trendshift.io/developers/2235" target="_blank"><img src="https://trendshift.io/api/badge/developers/2235" alt="anmol098 | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
-<table width="1200px" cellspacing="0" cellpadding="0">
-<tr>
-<td width="600px" valign="top">
+### 📫 Like to meet me?
 
-**Latest Releases**
+Pick a slot if you'd like to meet me and chat about anything you are passionate about - but make sure to describe the agenda
 
-<!-- recent_releases starts -->
-• [Lazo v0.2.0](https://github.com/tw93/Lazo/releases/tag/v0.2.0) - 2026-12-13<br>• [Kaku V0.33.0 Encore](https://github.com/tw93/Kaku/releases/tag/V0.33.0) - 2026-12-12<br>• [Mole V1.77.0 Precise](https://github.com/tw93/Mole/releases/tag/V1.77.0) - 2026-12-12<br>• [Waza V3.44.0 Plain](https://github.com/tw93/Waza/releases/tag/v3.44.0) - 2026-12-11<br>• [MiaoYan V4.14.0 Zinogre](https://github.com/tw93/MiaoYan/releases/tag/V4.14.0) - 2026-12-07<br>• [Pake V3.22.0 Anchor](https://github.com/tw93/Pake/releases/tag/V3.22.0) - 2026-12-07
-<!-- recent_releases ends -->
-</td>
-<td width="600px" valign="top">
+<a href="https://calendly.com/anmol098/30min" target="_blank"><img width="498" alt="meet_link" src="https://user-images.githubusercontent.com/15426564/144297439-f530f383-e73e-41e0-9914-a9b7d3f432e5.png"></a>
 
-**Recent Posts**
+👇 Hit in your console or terminal to connect with me.
 
-<!-- blog starts -->
-• [32 Best Restaurants...aten at in Hangzhou](https://tw93.fun/en/2026-12-14/hangzhou-food.html) - 2026-12-14<br>• [36 Good Things I Bought in 2026](https://tw93.fun/en/2026-12-04/goods.html) - 2026-12-04<br>• [The Mac Apps I Use Every Day in 2026](https://tw93.fun/en/2026-11-23/mac-apps.html) - 2026-11-23<br>• [294. Little Bicycle](https://weekly.tw93.fun/en/posts/294/) - 2026-12-14<br>• [293. Xixi Dawn Redwoods](https://weekly.tw93.fun/en/posts/293/) - 2026-12-07<br>• [292. Asian Games Park](https://weekly.tw93.fun/en/posts/292/) - 2026-11-30
-<!-- blog ends -->
-</td>
-</tr>
-</table>
+```bash
+npx anmol
+```
+**👆 This command line tool can be found at [npx anmol](https://github.com/anmol098/npx_card)**
+
+### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
+
+```javascript
+const anmol = {
+  name: "Anmol Pratap Singh",
+  pronouns: ["he", "him"],
+  languages: ["TypeScript", "JavaScript", "Python", "Dart"],
+  askMeAbout: [
+    "web development",
+    "mobile app development",
+    "cloud architecture",
+    "generative AI",
+    "agentic systems",
+    "SaaS products",
+    "system design"
+  ],
+
+  technologies: {
+    frontend: {
+      frameworks: ["React", "Next.js"],
+      styling: ["Tailwind CSS", "Sass", "Bootstrap"],
+      uiLibraries: [
+        "Material UI",
+        "Ant Design",
+        "Chakra UI",
+        "shadcn/ui"
+      ]
+    },
+
+    backend: {
+      node: ["Node.js", "Express", "NestJS"],
+      python: ["Flask"]
+    },
+
+    mobile: {
+      crossPlatform: ["Flutter"]
+    },
+
+    devOps: {
+      tools: ["Docker", "GitHub Actions", "Nginx"],
+      practices: ["CI/CD", "Infrastructure as Code"]
+    },
+
+    cloud: {
+      aws: [
+        "EC2",
+        "S3",
+        "RDS",
+        "Lambda",
+        "Fargate",
+        "CloudWatch"
+      ],
+      gcp: [
+        "Compute Engine",
+        "Cloud Run",
+        "Cloud Functions",
+        "Cloud Storage",
+        "Firestore",
+        "BigQuery"
+      ]
+    },
+
+    databases: {
+      relational: ["PostgreSQL"],
+      nosql: ["MongoDB", "Firebase Realtime DB", "Firestore"],
+      inMemory: ["Redis"]
+    },
+
+    realtimeAndAPIs: [
+      "REST APIs",
+      "WebSockets",
+      "Socket.IO"
+    ],
+
+    ai: {
+      generativeAI: [
+        "LLM integration",
+        "Prompt engineering",
+        "Vector databases",
+        "AI agents",
+        "Workflow automation"
+      ],
+      architectures: [
+        "agentic architecture",
+        "tool-augmented agents",
+        "multi-agent systems"
+      ],
+      models: ["OpenAI", "Gemini", "Llama"]
+    }
+  },
+
+  architecture: {
+    frontend: ["SPA", "SSR"],
+    backend: ["monolith", "microservices", "serverless"],
+    cloudPatterns: [
+      "event-driven",
+      "agentic systems",
+      "scalable SaaS"
+    ],
+    data: ["relational", "nosql", "in-memory"]
+  },
+currentFocus:"Building scalable AI-first SaaS products with agentic architectures",
+funFact: "Most bugs disappear after a coffee and a clean commit history"
+};
+```
+
+<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> 😊</em>
+
+---
+<!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C520%20hrs%2010%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-259%20hrs%208%20mins-blue?style=flat)
+
+![Profile Views](http://img.shields.io/badge/Profile%20Views-183-blue?style=flat)
+
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-663.12%20million%20lines%20of%20code-blue?style=flat)
+
+**🐱 My GitHub Data** 
+
+> 📦 400.5 kB Used in GitHub's Storage 
+ > 
+> 🏆 5,047 Contributions in the Year 2026
+ > 
+> 🚫 Not Opted to Hire
+ > 
+> 📜 28 Public Repositories 
+ > 
+> 🔑 34 Private Repositories 
+ > 
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                60621 commits       ████████░░░░░░░░░░░░░░░░░   33.53 % 
+🌆 Daytime                52443 commits       ███████░░░░░░░░░░░░░░░░░░   29.01 % 
+🌃 Evening                45016 commits       ██████░░░░░░░░░░░░░░░░░░░   24.90 % 
+🌙 Night                  22692 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.55 % 
+```
+📅 **I'm Most Productive on Saturday** 
+
+```text
+Monday                   17415 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   09.63 % 
+Tuesday                  32488 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.97 % 
+Wednesday                27449 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.18 % 
+Thursday                 19164 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.60 % 
+Friday                   19165 commits       ███░░░░░░░░░░░░░░░░░░░░░░   10.60 % 
+Saturday                 33912 commits       █████░░░░░░░░░░░░░░░░░░░░   18.76 % 
+Sunday                   31179 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Dubai
+
+💬 Programming Languages: 
+No Activity Tracked This Week
+
+🔥 Editors: 
+No Activity Tracked This Week
+
+💻 Operating System: 
+No Activity Tracked This Week
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+No AI Coding Activity Tracked This Week
+```
+
+**I Mostly Code in JavaScript** 
+
+```text
+JavaScript               34 repos            █████████░░░░░░░░░░░░░░░░   36.56 % 
+TypeScript               20 repos            █████░░░░░░░░░░░░░░░░░░░░   21.51 % 
+Rich Text Format         1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
+MDX                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
+HTML                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
+```
+
+
+
+
+ Last Updated on 15/12/2026 20:46:19 UTC
+<!--END_SECTION:waka-->
+
+**These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
+
+NOTE: Top languages does not indicate my skill level or anything like that. It is just a metric of which languages have been hosted by me on GitHub based on the usage across repositories. There are others which I haven't put up on GitHub.
+
